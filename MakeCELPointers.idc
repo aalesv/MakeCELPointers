@@ -638,6 +638,7 @@ static CreatePcodeArray() {
 	SetArrayString(pcArray, 0x2205, "NOX SENSOR HEATER MALF.");
 	SetArrayString(pcArray, 0x220E, "NOX SENSOR HEATER MALF1.");
 	SetArrayString(pcArray, 0x220F, "NOX SENSOR HEATER MALF2.");
+	SetArrayString(pcArray, 0x2226, "BARO. PRESSURE SENSOR A CIRCUIT");
 	SetArrayString(pcArray, 0x2227, "BARO. PRESSURE CIRCUIT RANGE/PERF");
 	SetArrayString(pcArray, 0x2228, "BARO. PRESSURE CIRCUIT LOW INPUT");
 	SetArrayString(pcArray, 0x2229, "BARO. PRESSURE CIRCUIT HIGH INPUT");

@@ -1798,6 +1798,11 @@
 				<state data="01" name="on"/>
 				<state data="00" name="off"/>
 		</table>
+		<table category="Diagnostic Trouble Codes" name="(P2226) BARO. PRESSURE SENSOR A CIRCUIT" sizey="1" type="Switch">
+			<description>BAROMETRIC PRESSURE SENSOR A CIRCUIT</description>
+				<state data="01" name="on"/>
+				<state data="00" name="off"/>
+		</table>
 		<table category="Diagnostic Trouble Codes" name="(P2227) BARO. PRESSURE CIRCUIT RANGE/PERF" sizey="1" type="Switch">
 			<description>BAROMETRIC PRESSURE CIRCUIT RANGE/ PERFORMANCE. To disable this DTC, make sure the box above is unchecked. Off-road use only.</description>
 			<state data="01" name="on"/>
